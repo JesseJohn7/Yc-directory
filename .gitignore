@@ -13,9 +13,13 @@
 # testing
 /coverage
 
+
 # next.js
 /.next/
 /out/
+
+# Environment variables
+.env.local
 
 # production
 /build
@@ -32,6 +36,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+
 
 # vercel
 .vercel
